@@ -1,0 +1,131 @@
+/* PRIVACY POLICY PAGE */
+
+.privacy-page.MuiContainer-root {
+    max-width: 1050px;
+    padding: 48px 16px;
+    text-align: center;
+    animation: slideUp 1.3s ease;
+}
+
+/* HEADINGS */
+
+.privacy-page h2,
+.privacy-page h3 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.privacy-page h2 {
+    font-size: 35px;
+}
+
+.privacy-page h3 {
+    font-size: 23px;
+}
+
+/* PARAGRAPHS */
+
+.privacy-page p {
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* PRIVACY POLICY CARDS */
+
+.privacy-page .policy-card {
+    background-color: #350D13;
+    color: #F3E9D5;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    text-align: left;
+    margin: 24px 0;
+    transition: 0.4s;
+}
+
+.privacy-page .policy-card h3 {
+    padding-bottom: 4px;
+}
+
+.privacy-page .policy-card .MuiCardContent-root {
+    padding: 24px;
+}
+
+/* CARD HOVER EFFECT */
+
+.privacy-page .policy-card:hover {
+    background-color: #4A0710;
+    transform: translateX(5px);
+    box-shadow: 0 0 15px #B08D45;
+}
+
+/* CONTACT LINKS */
+
+.privacy-page .MuiLink-root {
+    color: #D9B76E;
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+.privacy-page .MuiLink-root:hover {
+    color: white;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    .privacy-page.MuiContainer-root {
+        padding: 30px 15px;
+    }
+
+    .privacy-page h2 {
+        font-size: 25px;
+    }
+
+    .privacy-page h3 {
+        font-size: 19px;
+    }
+
+    .privacy-page p {
+        font-size: 15px;
+    }
+
+    .privacy-page .policy-card {
+        margin: 15px 0;
+    }
+
+    .privacy-page .policy-card h3 {
+        padding-bottom: 2px;
+    }
+
+    .privacy-page .policy-card .MuiCardContent-root {
+        padding: 16px;
+    }
+
+    .privacy-page .policy-card:hover {
+        transform: none;
+    }
+
+    .privacy-page .MuiLink-root {
+        font-size: 15px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .privacy-page,
+    .privacy-page * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

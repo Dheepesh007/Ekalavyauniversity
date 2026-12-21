@@ -1,0 +1,131 @@
+/* TERMS AND CONDITIONS PAGE */
+
+.terms-page.MuiContainer-root {
+    max-width: 1050px;
+    padding: 48px 16px;
+    text-align: center;
+    animation: slideUp 1.3s ease;
+}
+
+/* HEADINGS */
+
+.terms-page h2,
+.terms-page h3 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.terms-page h2 {
+    font-size: 35px;
+}
+
+.terms-page h3 {
+    font-size: 23px;
+}
+
+/* PARAGRAPHS */
+
+.terms-page p {
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* TERMS AND CONDITIONS CARDS */
+
+.terms-page .policy-card {
+    background-color: #350D13;
+    color: #F3E9D5;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    text-align: left;
+    margin: 24px 0;
+    transition: 0.4s;
+}
+
+.terms-page .policy-card h3 {
+    padding-bottom: 4px;
+}
+
+.terms-page .policy-card .MuiCardContent-root {
+    padding: 24px;
+}
+
+/* CARD HOVER EFFECT */
+
+.terms-page .policy-card:hover {
+    background-color: #4A0710;
+    transform: translateX(5px);
+    box-shadow: 0 0 15px #B08D45;
+}
+
+/* LINKS */
+
+.terms-page .MuiLink-root {
+    color: #D9B76E;
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+.terms-page .MuiLink-root:hover {
+    color: white;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    .terms-page.MuiContainer-root {
+        padding: 30px 15px;
+    }
+
+    .terms-page h2 {
+        font-size: 25px;
+    }
+
+    .terms-page h3 {
+        font-size: 19px;
+    }
+
+    .terms-page p {
+        font-size: 15px;
+    }
+
+    .terms-page .policy-card {
+        margin: 16px 0;
+    }
+
+    .terms-page .policy-card h3 {
+        padding-bottom: 2px;
+    }
+
+    .terms-page .policy-card .MuiCardContent-root {
+        padding: 15px;
+    }
+
+    .terms-page .policy-card:hover {
+        transform: none;
+    }
+
+    .terms-page .MuiLink-root {
+        font-size: 15px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .terms-page,
+    .terms-page * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

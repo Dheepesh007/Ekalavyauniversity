@@ -1,0 +1,398 @@
+/* Homepage */
+
+.homepage {
+    animation: fadeIn 1.5s ease;
+    text-align: center;
+}
+
+.homepage section {
+    padding: 45px 20px;
+    box-sizing: border-box;
+}
+
+.homepage section p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.homepage h2,
+.homepage h3 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.homepage h2 {
+    font-size: 32px;
+}
+
+/* Hero Section */
+
+#hero {
+    padding: 120px 20px;
+    border-bottom: 5px double #D9B76E;
+}
+
+#hero h2 {
+    font-size: 65px;
+    text-shadow: 3px 3px 8px black;
+    animation: slideUp 1.5s ease;
+}
+
+/* Common Homepage Buttons */
+
+body .home-button.MuiButton-root {
+    background-color: #D9B76E;
+    color: #21090D;
+    padding: 12px 25px;
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    border: 3px double #4A0710;
+    border-radius: 0;
+    transition: 0.3s;
+    text-transform: none;
+    box-shadow: none;
+}
+
+body .home-button.MuiButton-root:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #D9B76E;
+}
+
+/* About Section */
+
+#home-about {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-position: left 65%;
+    background-size: cover;
+    padding: 45px 6%;
+    min-height: 260px;
+    border-bottom: 2px solid #B08D45;
+}
+
+.homepage .about-text {
+    width: 50%;
+    text-align: left;
+    animation: slideUp 1.5s ease;
+}
+
+#home-about h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#home-about .home-button {
+    background: transparent;
+    color: #D9B76E;
+    border: 1px solid #D9B76E;
+}
+
+#home-about .home-button:hover {
+    background-color: #D9B76E;
+    color: #180D09;
+}
+
+/* Academic Schools */
+
+#schools .schools-container {
+    max-width: 1320px;
+}
+
+#schools .school-card {
+    background-color: #350D13;
+    color: #F3E9D5;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    transition: 0.4s;
+    height: 100%;
+    box-sizing: border-box;
+    box-shadow: none;
+}
+
+#schools .school-card img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+#schools .school-card h3 {
+    font-size: 21px;
+}
+
+#schools .school-card p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+#schools .MuiCardContent-root {
+    padding: 16px;
+}
+
+#schools .school-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #B08D45;
+}
+
+/* Admissions */
+
+#admissions {
+    flex-direction: row;
+    background: radial-gradient(
+        ellipse at left,
+        #8A4920,
+        #4A0710 40%,
+        #180D09 90%
+    );
+    border-top: 3px double #B08D45;
+    padding: 35px 8%;
+}
+
+#admissions img {
+    width: 350px;
+    max-width: 100%;
+    mix-blend-mode: screen;
+    animation: glow 3s infinite alternate;
+}
+
+#admissions h2 {
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+.homepage .admission-text {
+    max-width: 550px;
+    text-align: left;
+}
+
+/* Quick Enquiry Button */
+
+#enquiry-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 10;
+    box-shadow: 0 4px 12px #0008;
+}
+
+/* Quick Enquiry Form */
+
+#enquiry-form {
+    position: fixed;
+    right: 20px;
+    bottom: 85px;
+    width: 320px;
+    max-width: calc(100% - 40px);
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+    background-color: #350D13;
+    color: #F3E9D5;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    padding: 16px;
+    box-sizing: border-box;
+    text-align: center;
+    z-index: 11;
+    animation: slideUp 0.4s ease;
+}
+
+#enquiry-form h2 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-size: 22px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+#enquiry-form .MuiOutlinedInput-root {
+    background-color: #21090D;
+    color: #F3E9D5;
+    border-radius: 0;
+}
+
+#enquiry-form .MuiOutlinedInput-notchedOutline {
+    border-color: #B08D45;
+}
+
+#enquiry-form .MuiOutlinedInput-root.Mui-focused {
+    box-shadow: 0 0 8px #B08D45;
+}
+
+#enquiry-form .Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #D9B76E;
+}
+
+#enquiry-form .MuiInputBase-input {
+    font-family: "Times New Roman", serif;
+}
+
+#enquiry-form input {
+    padding: 12px;
+}
+
+#enquiry-form input::placeholder,
+#enquiry-form textarea::placeholder {
+    color: #C0B5A5;
+    opacity: 1;
+}
+
+#enquiry-form .MuiFormHelperText-root {
+    color: #FF9292;
+    margin-left: 0;
+}
+
+#enquiry-form .Mui-error .MuiOutlinedInput-notchedOutline {
+    border-color: #FF9292;
+}
+
+/* Indian Country Code */
+
+.phone-group {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.country-code {
+    background-color: #D9B76E;
+    color: #21090D;
+    border: 1px solid #B08D45;
+    padding: 12px;
+    height: 47px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+/* Extra footer space for enquiry button */
+
+.App:has(.homepage) footer {
+    padding-bottom: 75px;
+}
+
+/* Tablet Responsive Design */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    #hero {
+        padding: 90px 20px;
+    }
+
+    #hero h2 {
+        font-size: 48px;
+    }
+
+    #admissions img {
+        width: 220px;
+    }
+
+    #admissions h2 {
+        font-size: 30px;
+    }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 767px) {
+
+    #hero {
+        padding: 50px 15px;
+    }
+
+    #hero h2 {
+        font-size: 28px;
+        margin: 15px 0;
+    }
+
+    #hero p:first-child {
+        font-size: 11px;
+    }
+
+    .homepage section {
+        padding: 30px 15px;
+    }
+
+    .homepage section h2 {
+        font-size: 25px;
+    }
+
+    .homepage section p {
+        font-size: 15px;
+    }
+
+    body .home-button.MuiButton-root {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+
+    #home-about {
+        background-position: center;
+        padding: 35px 15px;
+    }
+
+    .homepage .about-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    #home-about h2 {
+        font-size: 25px;
+    }
+
+    #schools .school-card img {
+        height: 160px;
+    }
+
+    #schools .school-card h3 {
+        font-size: 20px;
+    }
+
+    #schools .school-card p {
+        font-size: 15px;
+    }
+
+    #admissions {
+        flex-direction: column;
+        padding: 25px 15px;
+    }
+
+    #admissions img {
+        width: 140px;
+    }
+
+    #admissions h2 {
+        font-size: 25px;
+        letter-spacing: 1px;
+    }
+
+    .homepage .admission-text {
+        text-align: center;
+    }
+
+    #enquiry-button {
+        right: 10px;
+        bottom: 10px;
+        font-size: 12px;
+        padding: 9px 14px;
+    }
+
+    #enquiry-form {
+        right: 10px;
+        bottom: 60px;
+        max-width: calc(100% - 20px);
+        max-height: calc(100vh - 75px);
+    }
+
+    .App:has(.homepage) footer {
+        padding-bottom: 65px;
+    }
+}

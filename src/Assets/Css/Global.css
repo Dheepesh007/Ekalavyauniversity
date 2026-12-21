@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #180D09;
+    color: #F3E9D5;
+    font-family: "Times New Roman", serif;
+}
+
+body .MuiTypography-root {
+    font-family: "Times New Roman", serif;
+}
+
+body .MuiTypography-h1,
+body .MuiTypography-h2,
+body .MuiTypography-h3,
+body .MuiTypography-h4,
+body .MuiTypography-h5,
+body .MuiTypography-h6 {
+    font-family: "Cinzel", serif;
+}
+
+body .MuiButton-root {
+    font-family: "Cinzel", serif;
+}
+
+body .MuiInputBase-root,
+body .MuiInputLabel-root,
+body .MuiFormHelperText-root {
+    font-family: "Times New Roman", serif;
+}
+
+body footer .MuiLink-root {
+    font-family: "Times New Roman", serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}

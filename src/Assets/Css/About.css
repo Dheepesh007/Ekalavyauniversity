@@ -1,0 +1,340 @@
+/* Common Styles */
+
+.about-page {
+    text-align: center;
+    animation: slideUp 1.5s ease;
+}
+
+.about-page section {
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.about-page h2,
+.about-page h3 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.about-page h2 {
+    font-size: 30px;
+}
+
+.about-page h3 {
+    font-size: 21px;
+}
+
+.about-page section p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* Buttons */
+
+.about-page .about-button.MuiButton-root {
+    background-color: #D9B76E;
+    color: #21090D;
+    padding: 12px 25px;
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    border: 3px double #4A0710;
+    border-radius: 0;
+    text-transform: none;
+    transition: 0.3s;
+    box-shadow: none;
+}
+
+.about-page .about-button.MuiButton-root:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #B08D45;
+}
+
+/* About University */
+
+#about-hero {
+    background-position: center;
+    background-size: cover;
+    padding: 65px 8%;
+    border-bottom: 5px double #B08D45;
+    text-align: left;
+}
+
+.about-intro-text {
+    max-width: 600px;
+}
+
+#about-hero h2 {
+    font-size: 42px;
+}
+
+/* Vision and Mission */
+
+#vision {
+    background: radial-gradient(
+        ellipse,
+        #350D13,
+        #180D09
+    );
+}
+
+.about-page .vision-box {
+    border-left: 3px solid #B08D45;
+    padding: 16px;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.about-page .vision-box h3 {
+    font-size: 25px;
+}
+
+/* Core Values */
+
+#values {
+    background-color: #4A0710;
+    border-block: 2px solid #B08D45;
+}
+
+.about-page .pillar {
+    border-top: 3px double #D9B76E;
+    border-bottom: 3px double #D9B76E;
+    padding: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    transition: 0.4s;
+}
+
+.about-page .pillar span {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-size: 45px;
+}
+
+.about-page .pillar:hover {
+    background-color: #350D13;
+    transform: translateY(-6px);
+}
+
+/* Academic Schools */
+
+.about-page .about-school {
+    height: 270px;
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #B08D45;
+    border-radius: 0;
+    color: #F3E9D5;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    transition: 0.4s;
+    box-sizing: border-box;
+}
+
+.about-school .MuiCardContent-root:last-child {
+    background: linear-gradient(
+        transparent,
+        #180D09
+    );
+    padding: 30px 15px 10px;
+}
+
+.about-page .about-school p {
+    font-size: 16px;
+}
+
+.about-page .about-school:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px #B08D45;
+}
+
+/* Infrastructure */
+
+#infrastructure {
+    background: linear-gradient(
+        to right,
+        #4A0710,
+        #21090D
+    );
+    border-block: 2px solid #B08D45;
+}
+
+#infrastructure img {
+    width: 500px;
+    max-width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border: 3px double #D9B76E;
+    box-sizing: border-box;
+}
+
+/* Campus Gallery */
+
+.about-page .campus-photo {
+    height: 240px;
+    background-position: center;
+    background-size: cover;
+    border: 2px solid #B08D45;
+    display: flex;
+    align-items: flex-end;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.about-page .campus-photo h3 {
+    background-color: #180D09DD;
+    padding: 15px 5px;
+    font-size: 18px;
+    width: 100%;
+    margin: 0;
+}
+
+.about-page .campus-photo:hover {
+    box-shadow: 0 0 18px #B08D45;
+}
+
+/* Why Choose Ekalavya */
+
+#why-choose {
+    background: linear-gradient(
+        to right,
+        #E8D7B5,
+        #F3E9D5,
+        #E8D7B5
+    );
+    color: #3B3026;
+    border-block: 5px double #B08D45;
+}
+
+#why-choose h2,
+#why-choose h3 {
+    color: #4A0710;
+}
+
+.about-page .reasons {
+    text-align: left;
+}
+
+.about-page .reasons > div {
+    border-bottom: 1px solid #B08D45;
+    margin-bottom: 16px;
+}
+
+.about-page .reasons p {
+    font-size: 16px;
+}
+
+/* Closing Section */
+
+#about-closing {
+    background: radial-gradient(
+        ellipse,
+        #4A0710,
+        #180D09
+    );
+    padding: 35px 20px;
+}
+
+#about-closing h2 {
+    font-size: 35px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 767px) {
+
+    .about-page section {
+        padding: 30px 15px;
+    }
+
+    .about-page h2 {
+        font-size: 25px;
+    }
+
+    .about-page h3 {
+        font-size: 19px;
+    }
+
+    .about-page section p {
+        font-size: 15px;
+    }
+
+    .about-page .about-button.MuiButton-root {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+
+    #about-hero {
+        padding: 40px 15px;
+        text-align: center;
+    }
+
+    .about-intro-text {
+        margin: auto;
+    }
+
+    #about-hero h2 {
+        font-size: 28px;
+    }
+
+    #about-hero p:first-child {
+        font-size: 12px;
+    }
+
+    .about-page .vision-box h3 {
+        font-size: 21px;
+    }
+
+    .about-page .pillar span {
+        font-size: 35px;
+    }
+
+    .about-page .about-school {
+        height: 220px;
+    }
+
+    .about-page .about-school p {
+        font-size: 15px;
+    }
+
+    #infrastructure img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .about-page .campus-photo {
+        height: 190px;
+    }
+
+    .about-page .campus-photo h3 {
+        font-size: 16px;
+        padding: 12px 5px;
+    }
+
+    .about-page .reasons p {
+        font-size: 15px;
+    }
+
+    #about-closing {
+        padding: 30px 15px;
+    }
+
+    #about-closing h2 {
+        font-size: 25px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-page {
+        animation: none;
+    }
+}

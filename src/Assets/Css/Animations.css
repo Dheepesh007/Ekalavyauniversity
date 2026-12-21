@@ -1,0 +1,41 @@
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 5px #B08D45);
+    }
+
+    to {
+        filter: drop-shadow(0 0 20px #D9B76E);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .homepage,
+    .homepage *,
+    #enquiry-form {
+        animation: none !important;
+        transition: none !important;
+    }
+}

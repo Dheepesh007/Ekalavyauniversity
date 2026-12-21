@@ -1,0 +1,358 @@
+/* COMMON STYLING */
+
+.placements-page {
+    text-align: center;
+    animation: slideUp 1.5s ease;
+}
+
+.placements-page section {
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.placements-page h2,
+.placements-page h3 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.placements-page h2 {
+    font-size: 30px;
+}
+
+.placements-page h3 {
+    font-size: 21px;
+}
+
+.placements-page section p {
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* BUTTONS */
+
+.placements-page .placement-button.MuiButton-root {
+    background-color: #D9B76E;
+    color: #21090D;
+    padding: 12px 25px;
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    border: 3px double #4A0710;
+    border-radius: 0;
+    transition: 0.3s;
+    text-transform: none;
+    box-shadow: none;
+}
+
+.placements-page .placement-button.MuiButton-root:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    border-color: #4A0710;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #D9B76E;
+}
+
+/* HERO SECTION */
+
+#placement-hero {
+    padding: 90px 20px;
+    border-bottom: 5px double #D9B76E;
+}
+
+#placement-hero h2 {
+    font-size: 45px;
+    text-shadow: 3px 3px 8px black;
+}
+
+#placement-hero p {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* PLACEMENT SUPPORT */
+
+.placements-page .support-item {
+    border-bottom: 2px solid #B08D45;
+    padding: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.placements-page .support-item:hover {
+    background-color: #350D13;
+    transform: translateY(-5px);
+}
+
+.placements-page .number {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-size: 38px;
+}
+
+.placements-page .support-item p {
+    font-size: 16px;
+}
+
+/* RECRUITMENT PROCESS */
+
+#recruitment-process {
+    background: linear-gradient(
+        to right,
+        #21090D,
+        #4A0710,
+        #21090D
+    );
+
+    border-block: 2px solid #B08D45;
+}
+
+.placements-page .placement-step {
+    padding: 16px;
+}
+
+.placements-page .placement-step span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Cinzel", serif;
+    font-size: 28px;
+    color: #D9B76E;
+    border: 2px solid #B08D45;
+    border-radius: 50%;
+    width: 75px;
+    height: 75px;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+    transition: 0.3s;
+}
+
+.placements-page .placement-step:hover span {
+    background-color: #D9B76E;
+    color: #21090D;
+    box-shadow: 0 0 20px #B08D45;
+}
+
+.placements-page .placement-step p {
+    font-size: 16px;
+}
+
+/* CAREER DEVELOPMENT */
+
+.placements-page .career-card {
+    background-color: #350D13;
+    color: #F3E9D5;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    height: 100%;
+    box-sizing: border-box;
+    transition: 0.4s;
+    box-shadow: none;
+}
+
+.placements-page .career-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.placements-page .career-card p {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.placements-page .MuiCardContent-root:last-child {
+    padding: 16px;
+}
+
+.placements-page .career-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #D9B76E;
+}
+
+/* INDUSTRY INTERACTION */
+
+#industry-interaction {
+    display: flex;
+    justify-content: flex-end;
+    background-position: center;
+    background-size: cover;
+    padding: 50px 7%;
+    border-block: 2px solid #B08D45;
+}
+
+.placements-page .industry-text {
+    width: 50%;
+    text-align: left;
+}
+
+/* CAREER PREPARATION */
+
+#career-preparation {
+    padding: 45px 7%;
+}
+
+.placements-page .preparation-text {
+    max-width: 450px;
+    margin: auto;
+    text-align: left;
+}
+
+.placements-page .career-checklist {
+    max-width: 400px;
+    margin: auto;
+    text-align: left;
+}
+
+.placements-page .career-checklist p {
+    border-bottom: 1px solid #B08D45;
+    padding: 12px;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+.placements-page .career-checklist p:hover {
+    background-color: #350D13;
+    padding-left: 20px;
+}
+
+.placements-page .career-checklist span {
+    color: #D9B76E;
+    margin-right: 10px;
+}
+
+/* CLOSING SECTION */
+
+#placement-closing {
+    flex-direction: row;
+
+    background: radial-gradient(
+        ellipse at right,
+        #8A4920,
+        #4A0710 45%,
+        #21090D
+    );
+
+    border-top: 2px solid #B08D45;
+    padding: 35px 8%;
+}
+
+.placements-page .placement-closing-text {
+    max-width: 650px;
+    text-align: left;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    .placements-page section {
+        padding: 30px 15px;
+    }
+
+    .placements-page h2 {
+        font-size: 25px;
+    }
+
+    .placements-page h3 {
+        font-size: 19px;
+    }
+
+    .placements-page section p {
+        font-size: 15px;
+    }
+
+    #placement-hero {
+        padding: 45px 15px;
+    }
+
+    #placement-hero h2 {
+        font-size: 28px;
+    }
+
+    #placement-hero p {
+        margin: 15px auto;
+    }
+
+    #placement-hero p:first-child {
+        font-size: 11px;
+    }
+
+    .placements-page .placement-button.MuiButton-root {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+
+    .placements-page .number {
+        font-size: 30px;
+    }
+
+    .placements-page .placement-step span {
+        font-size: 23px;
+        width: 60px;
+        height: 60px;
+    }
+
+    .placements-page .placement-step p,
+    .placements-page .support-item p {
+        font-size: 15px;
+    }
+
+    .placements-page .career-card img {
+        height: 160px;
+    }
+
+    .placements-page .career-card p {
+        font-size: 15px;
+    }
+
+    #industry-interaction {
+        padding: 35px 15px;
+    }
+
+    .placements-page .industry-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    #career-preparation {
+        padding: 30px 15px;
+    }
+
+    .placements-page .preparation-text {
+        text-align: center;
+    }
+
+    .placements-page .career-checklist p {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    #placement-closing {
+        flex-direction: column;
+        padding: 25px 15px;
+    }
+
+    .placements-page .placement-closing-text {
+        text-align: center;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .placements-page,
+    .placements-page * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

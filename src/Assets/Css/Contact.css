@@ -1,0 +1,360 @@
+/* CONTACT SECTION */
+
+#contact-section {
+    background-position: center;
+    background-size: cover;
+    padding: 60px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* COMMON HEADINGS */
+
+#contact-section h2,
+#contact-section h3 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+#contact-section h2 {
+    font-size: 35px;
+}
+
+#contact-section h3 {
+    font-size: 23px;
+}
+
+#contact-section p {
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* CONTACT CARDS */
+
+#contact-section .contact-cards {
+    margin-top: 24px;
+    animation: slideUp 1.3s ease;
+}
+
+#contact-section .contact-card {
+    background-color: #350D13;
+    color: #F3E9D5;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    text-align: left;
+    transition: 0.4s;
+}
+
+#contact-section .contact-card:hover {
+    box-shadow: 0 0 20px #B08D45;
+}
+
+#contact-section .contact-card .MuiCardContent-root {
+    padding: 24px;
+}
+
+#contact-section .contact-card h3 {
+    border-bottom: 1px solid #B08D45;
+    padding-bottom: 15px;
+}
+
+#contact-section .contact-card b {
+    color: #D9B76E;
+}
+
+/* CONTACT INFORMATION */
+
+#contact-section .contact-info {
+    border-bottom: 1px solid #B08D4566;
+    padding-bottom: 12px;
+}
+
+/* LINKS */
+
+#contact-section .MuiLink-root {
+    color: #D9B76E;
+    font-family: "Times New Roman", serif;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+#contact-section .MuiLink-root:hover {
+    color: white;
+}
+
+/* FORM LABELS */
+
+#contact-section .contact-label {
+    display: inline-block;
+    color: #D9B76E;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+/* INPUT FIELDS */
+
+#contact-section .MuiOutlinedInput-root {
+    background-color: #21090D;
+    color: #F3E9D5;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    border-radius: 0;
+}
+
+#contact-section .MuiOutlinedInput-notchedOutline {
+    border-color: #B08D45;
+}
+
+#contact-section input {
+    padding: 12px;
+}
+
+/* PLACEHOLDER */
+
+#contact-section input::placeholder,
+#contact-section textarea::placeholder {
+    color: #C0B5A5;
+    opacity: 1;
+}
+
+/* INPUT HOVER */
+
+#contact-section .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color: #D9B76E;
+}
+
+/* INPUT FOCUS */
+
+#contact-section .MuiOutlinedInput-root.Mui-focused {
+    background-color: #21090D;
+    box-shadow: 0 0 8px #B08D45;
+}
+
+#contact-section .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: #D9B76E;
+}
+
+/* INDIAN MOBILE NUMBER */
+
+#contact-section .contact-phone-group {
+    display: flex;
+    align-items: flex-start;
+}
+
+#contact-section .contact-country-code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #D9B76E;
+    color: #21090D;
+    border: 1px solid #B08D45;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    padding: 12px;
+    height: 47px;
+    box-sizing: border-box;
+}
+
+/* DROPDOWN MENU */
+
+#contact-section .MuiSelect-select {
+    padding: 12px 32px 12px 12px;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    color: #F3E9D5;
+}
+
+#contact-section .MuiSelect-icon {
+    color: #D9B76E;
+}
+
+/* TEXTAREA */
+
+#contact-section textarea {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* CHECKBOX */
+
+#contact-section .MuiCheckbox-root {
+    color: #B08D45;
+    padding-left: 0;
+}
+
+#contact-section .MuiCheckbox-root.Mui-checked {
+    color: #D9B76E;
+}
+
+/* PRIVACY POLICY */
+
+#contact-section .contact-privacy {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+#contact-section .contact-privacy .MuiTypography-root {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+#contact-section .contact-privacy label {
+    color: #D9B76E;
+    cursor: pointer;
+}
+
+/* VALIDATION MESSAGES */
+
+#contact-section .MuiFormHelperText-root {
+    color: #FF9292;
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 5px 0 0;
+    text-align: left;
+}
+
+#contact-section .MuiOutlinedInput-root.Mui-error
+.MuiOutlinedInput-notchedOutline {
+    border-color: #FF9292;
+}
+
+#contact-section .contact-error {
+    color: #FF9292;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* BUTTONS */
+
+#contact-section .contact-button {
+    background-color: #D9B76E;
+    color: #21090D;
+    padding: 12px 25px;
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    border: 3px double #4A0710;
+    border-radius: 0;
+    transition: 0.3s;
+    text-transform: none;
+    box-shadow: none;
+}
+
+#contact-section .contact-button:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px #D9B76E;
+}
+
+/* SUCCESS MESSAGE */
+
+#contact-section .MuiAlert-root {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    border-radius: 0;
+    text-align: left;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    #contact-section {
+        padding: 30px 12px;
+    }
+
+    #contact-section h2 {
+        font-size: 25px;
+    }
+
+    #contact-section h3 {
+        font-size: 19px;
+    }
+
+    #contact-section p {
+        font-size: 15px;
+    }
+
+    #contact-section .contact-cards {
+        padding: 0;
+    }
+
+    #contact-section .contact-card .MuiCardContent-root {
+        padding: 15px;
+    }
+
+    #contact-section .contact-card h3 {
+        padding-bottom: 12px;
+    }
+
+    #contact-section .contact-label {
+        font-size: 15px;
+    }
+
+    #contact-section input {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    #contact-section .MuiSelect-select {
+        padding: 10px 32px 10px 10px;
+        font-size: 16px;
+    }
+
+    #contact-section .contact-country-code {
+        padding: 10px;
+        height: 43px;
+    }
+
+    #contact-section .contact-info {
+        padding-bottom: 10px;
+    }
+
+    #contact-section .contact-privacy .MuiTypography-root {
+        font-size: 14px;
+    }
+
+    #contact-section .MuiFormHelperText-root {
+        font-size: 13px;
+        margin: 5px 0 0;
+    }
+
+    #contact-section .contact-error {
+        font-size: 13px;
+    }
+
+    #contact-section .contact-button {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+
+    #contact-section .MuiAlert-root {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #contact-section .contact-cards,
+    #contact-section .contact-cards * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

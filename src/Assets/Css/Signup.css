@@ -1,0 +1,322 @@
+/* SIGN UP SECTION */
+
+#signup-section {
+    background-position: center;
+    background-size: cover;
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+/* REGISTRATION CARD */
+
+#signup-section .signup-card {
+    background-color: #350D13;
+    color: #F3E9D5;
+    width: 450px;
+    max-width: 100%;
+    padding: 24px;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    text-align: center;
+    box-sizing: border-box;
+    animation: slideUp 1.3s ease;
+    transition: 0.4s;
+}
+
+#signup-section .signup-card:hover {
+    box-shadow: 0 0 20px #B08D45;
+}
+
+/* SIGN UP HEADER */
+
+#signup-section h2 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+#signup-section p {
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* INPUT FIELDS */
+
+#signup-section .signup-input {
+    margin-bottom: 16px;
+}
+
+#signup-section .MuiOutlinedInput-root {
+    background-color: #21090D;
+    color: #F3E9D5;
+    border-radius: 0;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+#signup-section .MuiOutlinedInput-input {
+    padding: 13px;
+}
+
+#signup-section .MuiOutlinedInput-notchedOutline {
+    border-color: #B08D45;
+}
+
+/* PLACEHOLDER */
+
+#signup-section input::placeholder {
+    color: #C0B5A5;
+    opacity: 1;
+}
+
+/* INPUT HOVER */
+
+#signup-section .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color: #D9B76E;
+}
+
+/* INPUT FOCUS */
+
+#signup-section .MuiOutlinedInput-root.Mui-focused {
+    background-color: #21090D;
+    box-shadow: 0 0 8px #B08D45;
+}
+
+#signup-section .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: #D9B76E;
+}
+
+/* INDIAN MOBILE NUMBER */
+
+#signup-section .signup-phone-group {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+#signup-section .signup-country-code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #D9B76E;
+    color: #21090D;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    border: 1px solid #B08D45;
+    padding: 13px;
+    height: 49px;
+    box-sizing: border-box;
+}
+
+/* VALIDATION MESSAGES */
+
+#signup-section .MuiFormHelperText-root {
+    color: #FF9292;
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 5px 0 0;
+    text-align: left;
+}
+
+#signup-section .MuiOutlinedInput-root.Mui-error
+.MuiOutlinedInput-notchedOutline {
+    border-color: #FF9292;
+}
+
+/* TERMS AND CONDITIONS */
+
+#signup-section .signup-terms {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+#signup-section .signup-terms .MuiTypography-root {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#signup-section .signup-terms label {
+    cursor: pointer;
+}
+
+/* CHECKBOX */
+
+#signup-section .MuiCheckbox-root {
+    color: #B08D45;
+    padding-left: 0;
+}
+
+#signup-section .MuiCheckbox-root.Mui-checked {
+    color: #D9B76E;
+}
+
+/* TERMS ERROR MESSAGE */
+
+#signup-section .signup-terms-error {
+    color: #FF9292;
+    font-size: 14px;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+#signup-section .signup-terms-error:empty {
+    display: none;
+}
+
+/* LINKS */
+
+#signup-section .MuiLink-root {
+    color: #D9B76E;
+    font-family: "Times New Roman", serif;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#signup-section .MuiLink-root:hover {
+    color: white;
+}
+
+/* CREATE ACCOUNT BUTTON */
+
+#signup-section .signup-button {
+    background-color: #D9B76E;
+    color: #21090D;
+    padding: 12px 25px;
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    border: 3px double #4A0710;
+    border-radius: 0;
+    transition: 0.3s;
+    text-transform: none;
+    box-shadow: none;
+    margin-top: 8px;
+}
+
+#signup-section .signup-button:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    border-color: #4A0710;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px #D9B76E;
+}
+
+/* EXISTING ACCOUNT */
+
+#signup-section .signup-login {
+    margin-top: 24px;
+}
+
+#signup-section .existing-login-button {
+    color: #D9B76E;
+    background-color: transparent;
+    padding: 12px;
+    border: 1px solid #B08D45;
+    border-radius: 0;
+    font-family: "Cinzel", serif;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: none;
+    transition: 0.3s;
+}
+
+#signup-section .existing-login-button:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px #B08D45;
+}
+
+/* SUCCESS MESSAGE */
+
+#signup-section .MuiAlert-root {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    border-radius: 0;
+    text-align: left;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    #signup-section {
+        padding: 30px 15px;
+    }
+
+    #signup-section .signup-card {
+        padding: 18px;
+    }
+
+    #signup-section h2 {
+        font-size: 24px;
+    }
+
+    #signup-section p {
+        font-size: 15px;
+    }
+
+    #signup-section .MuiOutlinedInput-input {
+        padding: 11px;
+        font-size: 16px;
+    }
+
+    #signup-section .signup-country-code {
+        padding: 10px;
+        height: 45px;
+    }
+
+    #signup-section .signup-terms .MuiTypography-root {
+        font-size: 14px;
+    }
+
+    #signup-section .MuiFormHelperText-root {
+        font-size: 13px;
+        margin: 5px 0 0;
+    }
+
+    #signup-section .signup-terms-error {
+        font-size: 13px;
+    }
+
+    #signup-section .signup-button {
+        font-size: 13px;
+        padding: 10px 18px;
+    }
+
+    #signup-section .existing-login-button {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    #signup-section .MuiAlert-root {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #signup-section .signup-card,
+    #signup-section .signup-card * {
+        animation: none !important;
+        transition: none !important;
+    }
+}

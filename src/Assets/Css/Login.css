@@ -1,0 +1,323 @@
+/* LOGIN SECTION */
+
+#login-section {
+    background-position: center;
+    background-size: cover;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* LOGIN CARD */
+
+#login-section .login-card {
+    background-color: #350D13;
+    color: #F3E9D5;
+    width: 420px;
+    max-width: 100%;
+    padding: 30px;
+    border: 3px double #B08D45;
+    border-radius: 0;
+    box-sizing: border-box;
+    text-align: center;
+    animation: slideUp 1.3s ease;
+    transition: 0.4s;
+}
+
+#login-section .login-card:hover {
+    box-shadow: 0 0 20px #B08D45;
+}
+
+/* LOGIN HEADING */
+
+#login-section h2 {
+    font-family: "Cinzel", serif;
+    color: #D9B76E;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+#login-section h4 {
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin: 16px 0;
+}
+
+#login-section p {
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+/* INPUT FIELDS */
+
+#login-section .login-input {
+    margin-bottom: 16px;
+}
+
+#login-section .MuiOutlinedInput-root {
+    background-color: #21090D;
+    color: #F3E9D5;
+    border-radius: 0;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+#login-section .MuiOutlinedInput-input {
+    padding: 13px;
+}
+
+#login-section .MuiOutlinedInput-notchedOutline {
+    border-color: #B08D45;
+}
+
+/* PLACEHOLDER */
+
+#login-section input::placeholder {
+    color: #C0B5A5;
+    opacity: 1;
+}
+
+/* INPUT HOVER */
+
+#login-section .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color: #D9B76E;
+}
+
+/* INPUT FOCUS */
+
+#login-section .MuiOutlinedInput-root.Mui-focused {
+    background-color: #21090D;
+    box-shadow: 0 0 8px #B08D45;
+}
+
+#login-section .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: #D9B76E;
+}
+
+/* VALIDATION MESSAGES */
+
+#login-section .MuiFormHelperText-root {
+    color: #FF9292;
+    font-family: "Times New Roman", serif;
+    font-size: 14px;
+    margin: 5px 0 0;
+    text-align: left;
+}
+
+#login-section .MuiOutlinedInput-root.Mui-error
+.MuiOutlinedInput-notchedOutline {
+    border-color: #FF9292;
+}
+
+/* REMEMBER ME AND FORGOT PASSWORD */
+
+#login-section .login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+#login-section .MuiFormControlLabel-root {
+    margin-right: 0;
+}
+
+#login-section .MuiFormControlLabel-label {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+/* CHECKBOX */
+
+#login-section .MuiCheckbox-root {
+    color: #B08D45;
+}
+
+#login-section .MuiCheckbox-root.Mui-checked {
+    color: #D9B76E;
+}
+
+/* LINKS */
+
+#login-section .MuiLink-root {
+    color: #D9B76E;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#login-section .MuiLink-root:hover {
+    color: white;
+}
+
+/* LOGIN BUTTON */
+
+#login-section .login-button {
+    background-color: #D9B76E;
+    color: #21090D;
+    padding: 12px 25px;
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    border: 3px double #4A0710;
+    border-radius: 0;
+    transition: 0.3s;
+    text-transform: none;
+    box-shadow: none;
+}
+
+#login-section .login-button:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    border-color: #4A0710;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px #D9B76E;
+}
+
+/* GOOGLE LOGIN */
+
+#login-section .google-button {
+    background-color: #21090D;
+    color: #D9B76E;
+    border: 1px solid #B08D45;
+    padding: 12px 25px;
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 0;
+    text-transform: none;
+    transition: 0.3s;
+}
+
+#login-section .google-button:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px #D9B76E;
+}
+
+/* ACCOUNT REGISTRATION */
+
+#login-section .login-register {
+    margin-top: 25px;
+}
+
+#login-section .register-button {
+    color: #D9B76E;
+    background-color: transparent;
+    padding: 12px;
+    border: 1px solid #B08D45;
+    border-radius: 0;
+    font-family: "Cinzel", serif;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: none;
+    transition: 0.3s;
+}
+
+#login-section .register-button:hover {
+    background-color: #D9B76E;
+    color: #21090D;
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px #B08D45;
+}
+
+/* SUCCESS MESSAGE */
+
+#login-section .MuiAlert-root {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    border-radius: 0;
+    text-align: left;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    #login-section {
+        padding: 30px 15px;
+    }
+
+    #login-section .login-card {
+        padding: 20px 15px;
+    }
+
+    #login-section h2 {
+        font-size: 24px;
+    }
+
+    #login-section h4 {
+        font-size: 15px;
+    }
+
+    #login-section p {
+        font-size: 15px;
+    }
+
+    #login-section .MuiOutlinedInput-input {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    #login-section .MuiFormControlLabel-label {
+        font-size: 13px;
+    }
+
+    #login-section .MuiLink-root {
+        font-size: 13px;
+    }
+
+    #login-section .login-button {
+        font-size: 13px;
+        padding: 10px 15px;
+    }
+
+    #login-section .google-button {
+        font-size: 13px;
+        padding: 10px 15px;
+    }
+
+    #login-section .login-register {
+        margin-top: 20px;
+    }
+
+    #login-section .register-button {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    #login-section .MuiFormHelperText-root {
+        font-size: 13px;
+        margin: 5px 0 0;
+    }
+
+    #login-section .MuiAlert-root {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #login-section .login-card,
+    #login-section .login-card * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
