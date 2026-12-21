@@ -5,7 +5,6 @@ import Paper from '@mui/material/Paper';
 
 import LoginHeader from '../Sections/Login/LoginHeader';
 import LoginForm from '../Sections/Login/LoginForm';
-import GoogleLogin from '../Sections/Login/GoogleLogin';
 import LoginRegister from '../Sections/Login/LoginRegister';
 
 import campus from '../Assets/Images/Homepage/campus.png';
@@ -32,8 +31,6 @@ function Loginpage() {
                 <LoginHeader />
 
                 <LoginForm />
-
-                <GoogleLogin />
 
                 <LoginRegister />
 
